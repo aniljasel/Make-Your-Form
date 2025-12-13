@@ -28,7 +28,7 @@ A modern, full-stack MERN application that allows users to create, customize, an
 
 1. **Clone the repository**
    ```bash
-   git clone <repository_url>
+   git clone https://github.com/aniljasel/make-your-form
    cd Make-Your-Form
    ```
 
